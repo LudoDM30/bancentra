@@ -5,6 +5,9 @@ import jakarta.validation.constraints.Digits;
 import jakarta.validation.constraints.NotNull;
 import java.math.BigDecimal;
 
+/**
+ * Contiene i dati necessari per richiedere un trasferimento.
+ */
 public record BankTransactionRequest(
 
         @NotNull
