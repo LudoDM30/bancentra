@@ -7,6 +7,9 @@ import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+/**
+ * Espone le API REST per creare e consultare i conti bancari.
+ */
 @RestController
 @RequestMapping("/api/accounts")
 public class BankAccountController {
