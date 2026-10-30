@@ -5,6 +5,9 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
+/**
+ * Contiene i dati richiesti per creare un conto bancario.
+ */
 public record BankAccountRequest(
 
         @NotBlank
