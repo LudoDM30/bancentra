@@ -4,6 +4,9 @@ import org.springframework.stereotype.Component;
 
 import java.math.BigInteger;
 
+/**
+ * Verifica il formato e il codice di controllo degli IBAN italiani.
+ */
 @Component
 public class IbanValidator {
 

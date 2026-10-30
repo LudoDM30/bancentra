@@ -12,6 +12,9 @@ import org.springframework.web.method.annotation.MethodArgumentTypeMismatchExcep
 import java.time.Instant;
 import java.util.stream.Collectors;
 
+/**
+ * Gestisce le eccezioni applicative e restituisce errori HTTP.
+ */
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 

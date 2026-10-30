@@ -8,6 +8,9 @@ import lombok.NoArgsConstructor;
 
 import java.time.Instant;
 
+/**
+ * Memorizza un evento da pubblicare su Kafka tramite outbox.
+ */
 @Entity
 @Table(name = "outbox_events")
 @Getter

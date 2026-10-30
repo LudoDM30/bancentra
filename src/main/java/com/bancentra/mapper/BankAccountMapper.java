@@ -5,6 +5,9 @@ import com.bancentra.dto.BankAccountResponse;
 import com.bancentra.entity.BankAccount;
 import org.springframework.stereotype.Component;
 
+/**
+ * Converte un conto bancario nel relativo DTO di risposta.
+ */
 @Component
 public class BankAccountMapper {
 
