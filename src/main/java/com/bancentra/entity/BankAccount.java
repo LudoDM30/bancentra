@@ -13,6 +13,9 @@ import java.math.BigDecimal;
 import java.time.Instant;
 
 
+/**
+ * Rappresenta un conto bancario e ne gestisce il saldo.
+ */
 @Entity
 @Table(name = "bank_accounts")
 @Getter
