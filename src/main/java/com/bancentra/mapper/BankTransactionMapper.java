@@ -4,6 +4,9 @@ import com.bancentra.dto.BankTransactionResponse;
 import com.bancentra.entity.BankTransaction;
 import org.springframework.stereotype.Component;
 
+/**
+ * Converte un trasferimento nel relativo DTO di risposta.
+ */
 @Component
 public class BankTransactionMapper {
 
