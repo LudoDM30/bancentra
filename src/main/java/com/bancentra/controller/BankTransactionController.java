@@ -7,6 +7,9 @@ import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+/**
+ * Espone l'API REST per eseguire trasferimenti bancari.
+ */
 @RestController
 @RequestMapping("/api/transactions")
 public class BankTransactionController {
