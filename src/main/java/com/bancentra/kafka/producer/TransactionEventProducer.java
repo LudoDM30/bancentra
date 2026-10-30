@@ -4,6 +4,9 @@ import com.bancentra.kafka.event.TransactionCompletedEvent;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Component;
 
+/**
+ * Pubblica su Kafka gli eventi dei trasferimenti completati.
+ */
 @Component
 public class TransactionEventProducer {
 
