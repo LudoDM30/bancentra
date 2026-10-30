@@ -11,6 +11,9 @@ import com.bancentra.repository.BankAccountRepository;
 import com.bancentra.validation.IbanValidator;
 import org.springframework.stereotype.Service;
 
+/**
+ * Gestisce la creazione e il recupero dei conti bancari.
+ */
 @Service
 public class BankAccountService {
 
