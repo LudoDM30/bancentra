@@ -9,6 +9,9 @@ import lombok.NoArgsConstructor;
 import java.math.BigDecimal;
 import java.time.Instant;
 
+/**
+ * Rappresenta un trasferimento di denaro tra due conti.
+ */
 @Entity
 @Table(name = "bank_transactions")
 @Getter
