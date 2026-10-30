@@ -12,6 +12,9 @@ import com.bancentra.repository.BankTransactionRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+/**
+ * Gestisce i trasferimenti di denaro tra conti bancari.
+ */
 @Service
 public class BankTransactionService {
 
