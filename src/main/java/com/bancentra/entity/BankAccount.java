@@ -1,6 +1,8 @@
 
 package com.bancentra.entity;
 
+import com.bancentra.exception.InsufficientBalanceException;
+import com.bancentra.exception.InvalidAmountException;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;
@@ -36,4 +38,31 @@ public class BankAccount {
 
     @Version
     private Long version;
+
+    public BankAccount(String iban, String holderName) {
+        this.iban = iban;
+        this.holderName = holderName;
+        this.balance = BigDecimal.ZERO;
+        this.createdAt = Instant.now();
+    }
+
+    public void debit(BigDecimal amount) {
+        validateAmount(amount);
+        if (balance.compareTo(amount) < 0) {
+            throw new InsufficientBalanceException();
+        }
+        this.balance = balance.subtract(amount);
+    }
+
+    public void credit(BigDecimal amount) {
+        validateAmount(amount);
+        this.balance = balance.add(amount);
+    }
+
+    private void validateAmount(BigDecimal amount) {
+        if (amount == null || amount.signum() <= 0) {
+            throw new InvalidAmountException();
+        }
+    }
+
 }
