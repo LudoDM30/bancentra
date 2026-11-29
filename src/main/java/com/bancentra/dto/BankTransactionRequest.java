@@ -6,7 +6,7 @@ import jakarta.validation.constraints.NotNull;
 import java.math.BigDecimal;
 
 /**
- * Contiene i dati necessari per richiedere un trasferimento.
+ * Contiene i dati necessari per richiedere un trasferimento di denaro.
  */
 public record BankTransactionRequest(
 

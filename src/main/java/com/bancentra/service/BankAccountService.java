@@ -48,7 +48,6 @@ public class BankAccountService {
     public BankAccountResponse getAccountById(Long id) {
         BankAccount account = bankAccountRepository.findById(id)
                 .orElseThrow(() -> new BankAccountNotFoundException(id));
-
         return bankAccountMapper.toResponse(account);
     }
 

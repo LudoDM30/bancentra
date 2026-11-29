@@ -2,7 +2,10 @@ package com.bancentra.kafka.producer;
 
 import com.bancentra.kafka.event.TransactionCompletedEvent;
 import org.springframework.kafka.core.KafkaTemplate;
+import org.springframework.kafka.support.SendResult;
 import org.springframework.stereotype.Component;
+
+import java.util.concurrent.CompletableFuture;
 
 /**
  * Pubblica su Kafka gli eventi dei trasferimenti completati.
@@ -18,8 +21,9 @@ public class TransactionEventProducer {
         this.kafkaTemplate = kafkaTemplate;
     }
 
-    public void publish(TransactionCompletedEvent event) {
+    public CompletableFuture<SendResult<String, TransactionCompletedEvent>> publish(
+            TransactionCompletedEvent event) {
         String key = event.senderAccountId().toString();
-        kafkaTemplate.send(TOPIC, key, event);
+        return kafkaTemplate.send(TOPIC, key, event);
     }
 }
